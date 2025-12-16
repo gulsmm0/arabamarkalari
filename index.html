@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Araba Markaları</title>
+</head>
+
+<body>
+
+    <h2>Araba Markası Giriniz (Toplam 10 adet)</h2>
+
+    <form onsubmit="markaEkle(); return false;">
+        <input type="text" id="markaInput" required>
+        <button type="submit">Ekle</button>
+    </form>
+
+    <p id="bilgi"></p>
+
+    <h3>Girilen Tüm Markalar</h3>
+    <ul id="tumMarkalar"></ul>
+
+    <h3>İçinde "a" Harfi Olan Markalar</h3>
+    <ul id="aIcerenler"></ul>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
